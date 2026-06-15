@@ -1,0 +1,14 @@
+{
+      "transactionId": "TXN-100001",
+      "region": "emea",
+      "storeId": "store-042",
+      "timestamp": "2026-06-15T08:03:11Z",
+      "product": { "sku": "SKU-BEV-0012", "name": "Sparkling Water 1L", "category": "beverages" },
+      "quantity": 2,
+      "unitPrice": 1.49,
+      "totalAmount": 2.98,
+      "currency": "EUR",
+      "paymentMethod": "card",
+      "loyaltyId": "LOY-88231",
+      "cashierId": "CASH-07"
+}
